@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/<login>/devops-gitops.git
+    repoURL: https://github.com/zverobot1k/devops-gitops.git
     targetRevision: main
     path: k8s
   destination:
